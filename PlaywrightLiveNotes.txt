@@ -317,6 +317,7 @@ CSS: CSS stands for cascading style sheet , this is language used to provide sty
 - CssSelector does not support any method it support special characters
 
 In Playwright to identify element based on css and xpath use locator()
+
 Syntax
 ============
 1.tagname with id #
@@ -366,8 +367,91 @@ Example
 ===========
 a.nav-link[href='sign-out.html']
 
-
-Next session
+17-10-2026
 =====================
-Explaination on Github is pending.....
+
+Session
+=====================
+Explaination on Github Basics....
+
+CssSelectors with Substring Operators/Symbols
+========================================
+ * contains from java /includes() from Js:partial match
+ ^ startswith :match with prefix value
+ $ endsWith: match with suffix value
+
+ 1. * contains/includes: partial match
+ ==========================================
+ Syntax:
+ ============
+ tagname[attribute *='partial value']
+
+ Examples
+ =================
+ <input type="text" id="twotabsearchtextbox" value="">
+
+ input[id *='searchtext'].......1 of 1
+
+
+2. ^ startswith (prefix value)
+====================
+Syntax
+============
+tagname[attribute ^='prefix value']
+
+Example:
+===============
+ <input type="text" id="twotabsearchtextbox" value="">
+
+input[id ^='twotab'].........1 of 1 match
+
+3. $ endsWith (suffix value)
+=================================
+Syntax:
+=============
+tagname[attribute $='suffix value']
+
+Example:
+===============
+ <input type="text" id="twotabsearchtextbox" value="">
+
+input[id $='box'].........1 of 1 match
+
+Multiple Elements
+====================
+Parent & child relations
+=========================
+1. decedent (without direct child relation/node)
+================================================-
+here we need to use white space
+Syntax:
+================
+parenttagname childtagname ............direct + indirect childs for that parent
+
+Example:
+------------
+aside a   13 nodes
+
+2. direct child (>)
+=======================
+Syntax
+=========
+parenttagname>childtag
+
+
+Example:
+--------------
+div.list-group>a     13 match
+
+Css With indexing
+===================
+nth-child(index)
+
+Syntax:
+===============
+parentTag>childtagname:nth-child(index)
+
+
+=========================================================
+
 
