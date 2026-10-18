@@ -55,3 +55,12 @@ Type password incorrectPassword into Password field
 Push Submit button
 Verify error message is displayed
 Verify error message text is Your password is invalid!
+
+=====================================================
+Assignment 5:
+Navigate to https://www.amazon.in/ app and search for "macbook pro" and get the search
+result along with count in console.
+
+Assignment 6:
+Navigate to https://tutorialsninja.com/demo/index.php?route=account/login app
+and get the all footer links text in console.
