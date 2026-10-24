@@ -64,3 +64,17 @@ result along with count in console.
 Assignment 6:
 Navigate to https://tutorialsninja.com/demo/index.php?route=account/login app
 and get the all footer links text in console.
+
+Assignment 7: xpath
+Navigate to https://tutorialsninja.com/demo/index.php?route=account/login app
+and automate login and logout scenario based on xpath
+
+
+Assignment 8:
+Write script for Login  and Logout Functionality of Orangehrm using xpath
+Use URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+Assignment 9:
+Navigate to https://testautomationpractice.blogspot.com/p/playwrightpractice.html app 
+and locate all scenarios as per built in locator strategy.
+
