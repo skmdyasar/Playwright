@@ -685,7 +685,7 @@ page.getByTestId() to locate an element based on its data-testid attribute (othe
 
 ==========================================
 
-WebElement Autromations
+WebElement Automations
 ==========================
 
 Javascript Features Automation
@@ -734,14 +734,30 @@ const link = document.querySelector("#homeLink") as HTMLAnchorElement;
 -scroll the page
 -get the title
 -refresh webpage
+-interact and perform actions on element
 -hidden element automation
 -disable element automation
-
+==================================================================
 Dropdown Automation
 ===========================
 1. <Select> tag based dropdown
 
 2. Bootstrap/Javascript/AutoSuggetion
+=================================
+Locator.filter()
+===================
+This method narrows existing locator according to the options, for example filters by text.
+ It can be chained to filter multiple times.
+
+Syntax:
+================
+(method) Locator.filter(options?: {
+    has?: Locator | undefined;
+    hasNot?: Locator;
+    hasNotText?: string | RegExp;
+    hasText?: string | RegExp;
+    visible?: boolean;
+} | undefined): Locator
 
 
 Calendar/Date picker Automation

@@ -78,3 +78,11 @@ Assignment 9:
 Navigate to https://testautomationpractice.blogspot.com/p/playwrightpractice.html app 
 and locate all scenarios as per built in locator strategy.
 
+Assignment 10: Select base dropdown
+Navigate to https://register.rediff.com/register/register.php?FormName=user_details app and automate for dropdown
+
+Assignment 11: Select base dropdown
+Navigate to https://www.amazon.in/ and automate dropdown
+
+Assignment 12: Bootsrap dropdown
+Navigate to https://www.redbus.in/ and automate from and to both dropdown
