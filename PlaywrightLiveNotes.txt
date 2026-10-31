@@ -761,6 +761,17 @@ Syntax:
 
 
 Calendar/Date picker Automation
+==============================
+done---> Way to automate in same maual way(no inbuilt method)
+
+how to read data from File
+============================
+json
+=======
+From the file if you wanted read data then import fs object
+
+csv
+excel
 
 Data driven Testing
 ==================

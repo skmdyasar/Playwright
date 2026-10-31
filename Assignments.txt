@@ -86,3 +86,16 @@ Navigate to https://www.amazon.in/ and automate dropdown
 
 Assignment 12: Bootsrap dropdown
 Navigate to https://www.redbus.in/ and automate from and to both dropdown
+
+Assignment 13: Bootstrap dropdown
+Navigate to https://www.jqueryscript.net/demo/Drop-Down-Combo-Tree/ and automate 
+Multi Selection With Cascade Option Select
+
+Assignment 14: REdbus calendar
+Navigate https://www.redbus.in/ app and autodate given calendar
+
+
+Assignment 15: JsonFileData
+Navigate https://opensource-demo.orangehrmlive.com/web/index.php/auth/login 
+create json file with Admin as username and admin123 as password
+then read the data from file and use it test case for Login.

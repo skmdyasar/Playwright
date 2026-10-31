@@ -1,6 +1,6 @@
 
 
-import {test,expect, Locator} from "@playwright/test";
+import {test,expect,Locator,Page} from "@playwright/test";
 
 test("Test for Redbus bootstrap/Autosuggestion dropdown",async({page})=>{
 
@@ -75,7 +75,7 @@ test("Test for Jquery single selection dropdown",async({page})=>{
 })
 
 
-test.only("Test for Jquery single selection dropdown with filter()",async({page})=>{
+test("Test for Jquery single selection dropdown with filter()",async({page})=>{
 
     await page.goto('https://www.jqueryscript.net/demo/Drop-Down-Combo-Tree/');
 
@@ -97,3 +97,40 @@ test.only("Test for Jquery single selection dropdown with filter()",async({page}
     await page.waitForTimeout(3000);
 
 })
+
+test.only("Test for Multiple Selection dropdown",async({page})=>{
+
+await page.goto("https://www.jqueryscript.net/demo/Drop-Down-Combo-Tree/");
+
+await page.getByPlaceholder("Select").first().click();
+
+await page.waitForTimeout(1000);
+
+let allOptions:Locator=page.locator("(//div[@class='comboTreeDropDownContainer'])[1]//ul//li//span[@class='comboTreeItemTitle']");
+console.log("Total options are: "+allOptions.count);
+
+//multipleselection
+await selectMultipleOptions(page,allOptions,["choice 2","choice 3","choice 6 1","choice 6 2 2"]);
+
+
+/*
+let allOptions:Locator=page.locator("(//div[@class='comboTreeDropDownContainer'])[1]//ul//li//span[@class='comboTreeItemTitle']");
+console.log('Total options are: '+await allOptions.count());//15
+
+//filter
+await allOptions.filter({hasText:"choice 2"}).first().click();
+*/
+
+await page.waitForTimeout(3000);
+
+})
+
+//reusable function
+async function selectMultipleOptions(page:Page,allOptions:Locator,choices:string[])
+{
+    for(let choice of choices)
+      {
+        await allOptions.filter({hasText:`${choice}`}).first().click();
+    
+    }
+}
