@@ -99,3 +99,21 @@ Assignment 15: JsonFileData
 Navigate https://opensource-demo.orangehrmlive.com/web/index.php/auth/login 
 create json file with Admin as username and admin123 as password
 then read the data from file and use it test case for Login.
+
+Assignment 16: frame
+=========================
+Navigate to https://ui.vision/demo/webtest/frames/ app 
+and automate nested frame with frame 4 and frame5
+
+Assignment 17: frame
+====================
+Navigate to https://selectorshub.com/iframe-scenario/ app
+and automate frame
+
+Assignment 18:Alert
+==========================
+Navigate to https://testautomationpractice.blogspot.com/p/playwrightpractice.html app
+and just automate alerts
+Simple alert
+Confrimation alert
+Propmp alert with result
