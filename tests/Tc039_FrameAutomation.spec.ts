@@ -1,7 +1,7 @@
 
 
  
-import {test,expect, Locator, FrameLocator} from "@playwright/test";
+import {test,expect, Locator, FrameLocator, Frame} from "@playwright/test";
 
 test("Test for Simple iframe",async({page})=>{
 
@@ -51,3 +51,41 @@ test("Test for iframe automation",async({page})=>{
     await page.waitForTimeout(2000);
 
 })
+
+
+test("Test for multiple frame count and name with url of frame",async({page})=>{
+
+
+await page.goto("https://selectorshub.com/iframe-scenario/");
+
+await page.waitForLoadState('domcontentloaded');
+
+await page.waitForTimeout(2000);
+
+//page.frames():Frame[]: An array of all frames attached to the page.
+let allFrames:Frame[]=page.frames();
+console.log("Total frames on the page: "+allFrames.length);//7
+
+//for every frame get the frame name and url of frame
+/*
+1.name(): string
+Returns frame's name attribute as specified in the tag.
+If the name is empty, returns the id attribute instead.
+
+2.url():string
+Returns frame's url.
+*/
+for(let frame of allFrames)
+{
+    console.log("Frame name is: "+frame.name());
+    console.log("Frameurl is: "+frame.url());
+    
+    
+}
+
+
+await page.waitForTimeout(2000);
+
+
+})
+
