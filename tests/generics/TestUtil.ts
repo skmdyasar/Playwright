@@ -23,3 +23,21 @@ export async function scrollUpToElement(page:Page,element:Locator):Promise<void>
 {
 await element.scrollIntoViewIfNeeded();
 }
+
+
+export async function selectSpecificWindow(allPages:Page[],pageTitle:string)
+{
+    for(let p of allPages)
+    {
+        if((await p.title()).includes(pageTitle))
+        {
+            //activate that page
+            await p.bringToFront();
+            await p.waitForTimeout(2000);
+            break;
+        }
+    }
+
+
+
+}

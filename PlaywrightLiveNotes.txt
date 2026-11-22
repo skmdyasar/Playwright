@@ -947,10 +947,25 @@ Table Scenarios
 
 
 =========================================
-
-
-
 Window handling
+=========================
+
+brower--->context--->page
+
+1. 
+let [newPage]await Promise.all([
+                    //event
+                    context.waitForEvent('page'),
+                    //action
+                    page.locator("").click()
+                ])
+
+
+1.context.pages():Page[]:Returns all open pages in the context.
+
+2.bringToFront(): Promise<void>: Brings page to front (activates tab).
+
+====================================
 
 File Upload 
 File download
