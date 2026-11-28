@@ -966,21 +966,70 @@ let [newPage]await Promise.all([
 2.bringToFront(): Promise<void>: Brings page to front (activates tab).
 
 ====================================
+Shadow dom element
+==========================
+What is shadow dom?
+-------------------- 
+-It is a browser feature which provides isolated Dom inside main HTML dom
+-To reuse element developer use shadow dom so reusable elements they can maintain
+
+htmlmaindocument--->shadow host--->#shadow root--->shadow element
+
+What is shadow host?
+---------------------
+- Parent tag of shadow-root is host
+- the element to which shadow dom tree is attached is called shadow host
+
+what is shadow root?
+--------------------
+- the root node of shadow dom element /tree is called shadow root
+- #shadow-root(open)
+- if any root is open then only we can automate it
+technically closed root we cannot automate
+
+How to automate any shadow element?
+========================================
+Playwright support auto-piercing where playwright automatically locate elements inside shadow dom
+boundaries and playwright does not required to travel/find host and root element like selenium
+-For many normal CSS/text/role locator operations, Playwright 
+automatically pierces open Shadow DOM boundaries. 
+-Xpath does not support for Shadow dom 
+====================================================================
+SVG Element Automation
+=========================
+- Element design with <svg> tag we can called (Scalable Vector Graphics) in Web page
+- SVG (Scalable Vector Graphics) is an XML-based image 
+format for two-dimensional graphics 
+that scales to any size without losing sharpness or clarity
+
+How to automate?
+=======================
+- use cssSelector
+- use xpath with name() or local name()
+
+//*[name()='svg']
+
+=============================================
+MouseOperations + Keyboard operation
+=============================================
+rightclick: click({button:'right'})
+doubleclick: dblclick()
+mousehover:hover()
+drag and drop: dragTo()
+
+Keywboard operation
+=================
+copy paste
+press any key
 
 File Upload 
+
 File download
-
-MouseOperations +Keyboard operation
-
-svgElement
-
-Shadow dom element
-
 Assertions
-
-Playwright Codegen
 grouping
 Hooks
+
+Playwright Codegen
 
 Framework Design
 
