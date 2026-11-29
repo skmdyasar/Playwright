@@ -1,0 +1,172 @@
+[
+ {
+  "time": 1795956668181,
+  "duration": 35884.148,
+  "passed": 5,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 6,
+  "tests": {
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Rightclick action": [
+    "p",
+    24064
+   ],
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Doubleclick action": [
+    "p",
+    21664
+   ],
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Mouse hover on element": [
+    "f",
+    31689
+   ],
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Drag and drop ": [
+    "p",
+    24527
+   ],
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for copy and paste scenario": [
+    "p",
+    20952
+   ],
+   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Register page automation with keywboard command": [
+    "p",
+    24238
+   ]
+  }
+ },
+ {
+  "time": 1795957584229,
+  "duration": 6004.091000000015,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "p",
+    2749
+   ]
+  }
+ },
+ {
+  "time": 1795957983372,
+  "duration": 7705.496999999974,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "f",
+    3487
+   ]
+  }
+ },
+ {
+  "time": 1795958060416,
+  "duration": 4333.555,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "f",
+    2504
+   ]
+  }
+ },
+ {
+  "time": 1795958110712,
+  "duration": 5180.929,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "p",
+    2884
+   ]
+  }
+ },
+ {
+  "time": 1795958356519,
+  "duration": 6130.01,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "p",
+    3145
+   ]
+  }
+ },
+ {
+  "time": 1795958426034,
+  "duration": 9173.839,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "f",
+    7321
+   ]
+  }
+ },
+ {
+  "time": 1795958536464,
+  "duration": 3818.3910000002943,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+    "p",
+    1756
+   ]
+  }
+ },
+ {
+  "time": 1795958636861,
+  "duration": 4557.508,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Soft assertion": [
+    "p",
+    2617
+   ]
+  }
+ },
+ {
+  "time": 1795958662363,
+  "duration": 9214.541,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc051_Assertion.spec.ts::Test for Soft assertion": [
+    "f",
+    7270
+   ]
+  }
+ }
+]

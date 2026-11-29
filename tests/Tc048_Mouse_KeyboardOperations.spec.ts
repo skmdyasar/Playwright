@@ -111,3 +111,95 @@ test("Test for Drag and drop ",async({page})=>{
     await page.waitForTimeout(2000);
     
 })
+
+
+test("Test for copy and paste scenario",async({page})=>{
+
+
+    /*
+    windows
+    ----------------
+    Control+A: select entire text
+    Control+C: Copy
+    Control+V: paste
+
+    Mac
+    ---------------
+    Meta+A: select all
+    Meta+C: copy
+    Meta+V: paste
+
+    common solution
+    =====================
+    ControlOrMeta+A:select all
+    ControlOrMeta+C: copy
+    ControlOrMeta+V: paste
+
+    */
+await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+
+
+await page.locator("//p[text()='Username : Admin']").waitFor({state:'visible'});
+let text1:string=await page.locator("//p[text()='Username : Admin']").innerText();
+console.log(text1);
+let userName=text1.split(" : ")[1];
+console.log(userName);
+
+//paste
+await page.getByPlaceholder("Username").fill(userName);
+await page.getByPlaceholder("Username").press("ControlOrMeta+A");
+await page.getByPlaceholder("Username").press("ControlOrMeta+C");
+
+await page.getByPlaceholder("Password").press("ControlOrMeta+V");//Admin
+
+expect(page.getByPlaceholder("Password")).toHaveValue("Admin");
+
+await page.waitForTimeout(2000);
+
+})
+
+test("Test for Register page automation with keywboard command",async({page})=>{
+
+await page.goto("https://tutorialsninja.com/demo/index.php?route=account/register");
+
+//special keyboard scenarios to press one by one key
+await page.getByPlaceholder("First Name").pressSequentially("Amit",{delay:400});
+
+//press tab + type: lastname
+await page.keyboard.press('Tab');
+await page.keyboard.type("Sharma");
+
+//dynamic email
+let email="amit"+new Date().getTime()+"@gmail.com";
+console.log(email);
+
+//email
+await page.keyboard.press('Tab');
+await page.keyboard.type(email);
+
+
+//telephone
+
+await page.keyboard.press('Tab');
+await page.keyboard.type("787898098");
+
+//password
+await page.keyboard.press('Tab');
+await page.keyboard.type("test123");
+
+
+//confirm password
+await page.keyboard.press('Tab');
+await page.keyboard.type("test123");
+
+await page.keyboard.press('Tab');
+await page.keyboard.press('Tab');
+
+await page.keyboard.press('Tab');
+//Space is key which we can use to activate any checkbox,radiobutton or link
+await page.keyboard.press('Space');
+
+await page.keyboard.press('Tab');
+await page.keyboard.press('Enter');//click
+await page.waitForTimeout(2000);
+})

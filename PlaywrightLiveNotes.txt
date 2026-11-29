@@ -1020,15 +1020,91 @@ drag and drop: dragTo()
 Keywboard operation
 =================
 copy paste
+------------
+ 
+    windows
+    ----------------
+    Control+A: select entire text
+    Control+C: Copy
+    Control+V: paste
+
+    Mac
+    ---------------
+    Meta+A: select all
+    Meta+C: copy
+    Meta+V: paste
+
+    common solution
+    =====================
+    ControlOrMeta+A:select all
+    ControlOrMeta+C: copy
+    ControlOrMeta+V: paste
+
 press any key
 
+=====================================================
 File Upload 
+================
+1.where element is present with type="file"
+here use playwright method setInputFiles([""])
+
+2. Where element is present without type="file"
+here we have to use event
+filechooser event
 
 File download
+download event
+===============================================
+
+Sceenshot
+==============
+https://playwright.dev/docs/screenshots
+===================
+Reporting Labs Report 
+=========================
+smart report for playwright
+https://www.npmjs.com/package/reporting-labs
+
+step1:
+npm i -D reporting-labs@latest
+
+2. Create the config file
+npx reporting-labs init
+
+3. Add the reporter to playwright.config.ts
+
+import { defineConfig } from '@playwright/test';
+import reportingLabs from './reporting-labs.config';
+
+export default defineConfig({
+  reporter: [
+    ['list'],
+    ['reporting-labs', reportingLabs],   // <- add this line
+  ],
+});
+
 Assertions
+===============
+To validate current state of application we use assertion
+-PW support two types of aassertion
+
+1.hard assertion
+----------------
+- by default Pw support hard assertion
+- If assertion fail then pw will stop execution on that failure line
+
+expect()
+
+2.soft assertion
+----------------
+- If assertion fail pw continues execution
+
+expect.soft()
+
+========================================
+Tags
 grouping
 Hooks
-
 Playwright Codegen
 
 Framework Design
