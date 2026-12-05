@@ -59,6 +59,29 @@ npx playwright test tests/filepath.spec.ts --headed
 -----------------------------------------
 npx playwright test tests/fileName.spec.ts --headed --project=chromium | firefox |webkit
 
+5.To run test case based on title 
+npx playwright test -g "test case name"
+
+6. To run test case based on line number
+npx playwright test tests/Tc052_GroupingOfTest.spec.ts:23
+
+7. To execute last fail test case
+npx playwright test tests/Tc052_GroupingOfTest.spec.ts --last-failed
+
+8. To run specific tag
+npx playwright test --grep "@smoke"
+
+9.To run multiple tags 
+npx playwright test --grep "@smoke|@functional"
+
+10. To skip any test from current execution with tag
+npx playwright test --grep-invert "@tagname"
+
+11.to run test with trace viewer 
+npx playwright test tests/Tc052_GroupingOfTest.spec.ts --ui
+
+12.To run any test with retries(fail scenario)
+npx playwright test tests/Tc053_TagsInPlaywright.spec.ts --retries=2
 
 
 Playwright commands
@@ -1102,16 +1125,67 @@ expect()
 expect.soft()
 
 ========================================
-Tags
 grouping
-Hooks
-Playwright Codegen
+-------------
+- craete test suite
+- test.describe() we can design group:this is from Mocha framework
 
+Tags
+==============
+done
+using grep command we can run tag based test case
+
+
+Autowaiting & timeouts
+=======================
+Playwright Test execution timeout : 30sec
+Playwright assertion timeout : 5sec
+
+Auto-waiting means Playwright automatically waits for the required 
+conditions to be satisfied before performing an action or validating 
+an element. 
+In Playwright, automatic waiting is built into locator actions and web
+first assertions. 
+==================================================================
+StorageState
+==================
+Here In Pw we can store login session and reuse it for further test
+To store surrent session in to session.json file
+create folder auth in root directory of project
+and add path in storageState() 
+when you run test automatically current browser session will be added
+into session.json file and it will attached into auth folder
+
+To reuse
+test.use({storageState:"auth/session.json"})
+
+https://tutorialsninja.com/demo/index.php?route=checkout/cart
+
+
+==================================================
+Hooks
+=============
+Hooks is used for setup precondition for a test  and postcondition for a test in PW
+-Pw support 4 hooks
+
+1.beforeAll()
+2.afterAll()
+3.beforeEach()
+4.afterEach()
+
+Playwright Codegen
+=====================
+done
+
+==========================================================
 Framework Design
 
 API Testing
 
 Devops
+jenkins 
+github actions
+
 
 AI Integration
 

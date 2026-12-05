@@ -1,171 +1,511 @@
 [
  {
-  "time": 1795956668181,
-  "duration": 35884.148,
-  "passed": 5,
+  "time": 1796470457481,
+  "duration": 16536.316,
+  "passed": 4,
   "failed": 1,
   "flaky": 0,
   "skipped": 0,
-  "total": 6,
+  "total": 5,
   "tests": {
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Rightclick action": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Google application @regression": [
     "p",
-    24064
+    10789
    ],
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Doubleclick action": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for CRM application @smoke": [
     "p",
-    21664
+    8912
    ],
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Mouse hover on element": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for facebook app @regression": [
+    "p",
+    12938
+   ],
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Open cart application @functional": [
     "f",
-    31689
+    11609
    ],
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Drag and drop ": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Open cart application {tag:'@smoke'}": [
     "p",
-    24527
-   ],
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for copy and paste scenario": [
-    "p",
-    20952
-   ],
-   "chromium::tests/Tc048_Mouse_KeyboardOperations.spec.ts::Test for Register page automation with keywboard command": [
-    "p",
-    24238
+    8694
    ]
   }
  },
  {
-  "time": 1795957584229,
-  "duration": 6004.091000000015,
-  "passed": 1,
-  "failed": 0,
+  "time": 1796470577751,
+  "duration": 39671.373999999996,
+  "passed": 4,
+  "failed": 1,
   "flaky": 0,
   "skipped": 0,
-  "total": 1,
+  "total": 5,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Google application @regression": [
     "p",
-    2749
+    13256
+   ],
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for CRM application @smoke": [
+    "p",
+    11712
+   ],
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for facebook app @regression": [
+    "p",
+    16809
+   ],
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Open cart application @functional": [
+    "f",
+    7508
+   ],
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Open cart application {tag:'@smoke'}": [
+    "p",
+    11520
    ]
   }
  },
  {
-  "time": 1795957983372,
-  "duration": 7705.496999999974,
+  "time": 1796470805479,
+  "duration": 26971.451999999997,
   "passed": 0,
   "failed": 1,
   "flaky": 0,
   "skipped": 0,
   "total": 1,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+   "chromium::tests/Tc053_TagsInPlaywright.spec.ts::Test for Open cart application @functional": [
     "f",
-    3487
+    7229
    ]
   }
  },
  {
-  "time": 1795958060416,
-  "duration": 4333.555,
+  "time": 1796471523375,
+  "duration": 50.222999999999956,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796471534794,
+  "duration": 33382.068999999996,
   "passed": 0,
   "failed": 1,
   "flaky": 0,
   "skipped": 0,
   "total": 1,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
     "f",
-    2504
+    31571
    ]
   }
  },
  {
-  "time": 1795958110712,
-  "duration": 5180.929,
+  "time": 1796471749270,
+  "duration": 5370.737,
   "passed": 1,
   "failed": 0,
   "flaky": 0,
   "skipped": 0,
   "total": 1,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
     "p",
-    2884
+    3813
    ]
   }
  },
  {
-  "time": 1795958356519,
-  "duration": 6130.01,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
-    "p",
-    3145
-   ]
-  }
- },
- {
-  "time": 1795958426034,
-  "duration": 9173.839,
+  "time": 1796471834515,
+  "duration": 10156.492,
   "passed": 0,
   "failed": 1,
   "flaky": 0,
   "skipped": 0,
   "total": 1,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
     "f",
-    7321
+    8567
    ]
   }
  },
  {
-  "time": 1795958536464,
-  "duration": 3818.3910000002943,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Hard assertion": [
-    "p",
-    1756
-   ]
-  }
- },
- {
-  "time": 1795958636861,
-  "duration": 4557.508,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Soft assertion": [
-    "p",
-    2617
-   ]
-  }
- },
- {
-  "time": 1795958662363,
-  "duration": 9214.541,
+  "time": 1796471943777,
+  "duration": 8038.098999999999,
   "passed": 0,
   "failed": 1,
   "flaky": 0,
   "skipped": 0,
   "total": 1,
   "tests": {
-   "chromium::tests/Tc051_Assertion.spec.ts::Test for Soft assertion": [
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
     "f",
-    7270
+    5909
+   ]
+  }
+ },
+ {
+  "time": 1796472235981,
+  "duration": 7851.820999999999,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    5967
+   ]
+  }
+ },
+ {
+  "time": 1796472308019,
+  "duration": 10168.646,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    8151
+   ]
+  }
+ },
+ {
+  "time": 1796472402824,
+  "duration": 14175.013,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    12631
+   ]
+  }
+ },
+ {
+  "time": 1796472513780,
+  "duration": 15129.788,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    13407
+   ]
+  }
+ },
+ {
+  "time": 1796472585748,
+  "duration": 25317.971,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    23652
+   ]
+  }
+ },
+ {
+  "time": 1796472869956,
+  "duration": 71.29899999999998,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796472889587,
+  "duration": 26084.264,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    23167
+   ]
+  }
+ },
+ {
+  "time": 1796472960133,
+  "duration": 43198.051,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc054_AutowaitingTimeout.spec.ts::Test for timeout": [
+    "f",
+    40467
+   ]
+  }
+ },
+ {
+  "time": 1796474156679,
+  "duration": 71.29199999999992,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796474212327,
+  "duration": 8431.276,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc055_StoreSession.spec.ts::Test for Opencart login": [
+    "p",
+    5186
+   ]
+  }
+ },
+ {
+  "time": 1796474378911,
+  "duration": 6327.608000000007,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc056_ReuseStoredSession.spec.ts::Tets for Cart page": [
+    "p",
+    3928
+   ]
+  }
+ },
+ {
+  "time": 1796474507988,
+  "duration": 7014.703999999911,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc056_ReuseStoredSession.spec.ts::Tets for Cart page": [
+    "p",
+    4425
+   ]
+  }
+ },
+ {
+  "time": 1796475066366,
+  "duration": 901.5980000000001,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    3
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    6
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    6
+   ]
+  }
+ },
+ {
+  "time": 1796475134890,
+  "duration": 1368.757,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    15
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    10
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    15
+   ]
+  }
+ },
+ {
+  "time": 1796475229718,
+  "duration": 1411.707,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    5
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    4
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    7
+   ]
+  }
+ },
+ {
+  "time": 1796475276661,
+  "duration": 759.235,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    1
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    1
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    1
+   ]
+  }
+ },
+ {
+  "time": 1796475354590,
+  "duration": 1030.1689999999999,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    2
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    1
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    1
+   ]
+  }
+ },
+ {
+  "time": 1796475596323,
+  "duration": 23.02699999999993,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 0,
+  "tests": {}
+ },
+ {
+  "time": 1796475605983,
+  "duration": 43841.334,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc002_GoogleTitleUrlValidation.spec.ts::Test for Google application title and url validation": [
+    "f",
+    41973
+   ]
+  }
+ },
+ {
+  "time": 1796475705861,
+  "duration": 49742.808,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc011_LocatorDemo2_CssSelector.spec.ts::Test for CssSelector allsyntax": [
+    "p",
+    47694
+   ]
+  }
+ },
+ {
+  "time": 1796476163830,
+  "duration": 6800.229999999981,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Tc058_RecordedTest.spec.ts::test": [
+    "p",
+    4794
+   ]
+  }
+ },
+ {
+  "time": 1796476641869,
+  "duration": 978.6980000000001,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for open aplication": [
+    "p",
+    2
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for register process in aplication": [
+    "p",
+    3
+   ],
+   "chromium::tests/Tc057_Hooks.spec.ts::Test for login in  aplication": [
+    "p",
+    3
    ]
   }
  }
