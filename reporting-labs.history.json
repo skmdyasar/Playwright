@@ -1,0 +1,77 @@
+[
+ {
+  "time": 1796490625196,
+  "duration": 72590.337,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Assignments/Assignment20.spec.ts::test for Multiple Windows": [
+    "p",
+    14738
+   ]
+  }
+ },
+ {
+  "time": 1796490777140,
+  "duration": 11765.696,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Assignments/Assignment20.spec.ts::test for Multiple Windows": [
+    "p",
+    7224
+   ]
+  }
+ },
+ {
+  "time": 1796490993659,
+  "duration": 3278.729,
+  "passed": 0,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 1,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Assignments/Assignment20.spec.ts::test for Multiple Windows": [
+    "s",
+    0
+   ]
+  }
+ },
+ {
+  "time": 1796491074624,
+  "duration": 15697.143999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Assignment20.spec.ts::test for Multiple Windows": [
+    "p",
+    8283
+   ]
+  }
+ },
+ {
+  "time": 1796491133613,
+  "duration": 9588.589999999997,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/Assignments/Assignment1.spec.ts::Assignment 1": [
+    "p",
+    7251
+   ]
+  }
+ }
+]
