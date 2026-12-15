@@ -1,0 +1,10 @@
+
+
+
+import fs from "fs";
+
+export function jsonDDT(fileName:string):any
+{
+let jsData=JSON.parse(fs.readFileSync(`src/TestData/${fileName}.json`,'utf-8'));
+return jsData;
+}

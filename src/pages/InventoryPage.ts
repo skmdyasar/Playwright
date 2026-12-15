@@ -7,6 +7,7 @@ export class InventoryPage extends BasePage {
     private readonly footerList;
     private readonly addToCartBtn;
     private readonly cartOption;
+    private readonly selectBropDown;
 
     constructor(page:Page){
         super(page);
@@ -14,6 +15,7 @@ export class InventoryPage extends BasePage {
         this.footerList = page.locator("ul.social a");
         this.addToCartBtn = page.getByRole('button',{name:'Add to cart'});
         this.cartOption = page.locator("span.shopping_cart_badge");
+        this.selectBropDown = page.locator("select.product_sort_container");
     }
 
     async getProductCount() : Promise<number> {
@@ -44,7 +46,10 @@ export class InventoryPage extends BasePage {
         await this.addToCartBtn.waitFor({state:"visible"});
         await this.addToCartBtn.click();
         console.log(`Product ${productName} added to cart`);
+    }
 
+    async sortProducts(label:string){
+        await this.selectBropDown.selectOption({label:label});
     }
 
 }

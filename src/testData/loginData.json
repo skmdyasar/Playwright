@@ -1,0 +1,19 @@
+
+{
+    "validUserValidPassword":{
+        "username":"standard_user",
+        "password":"secret_sauce"
+    },
+    "validUserInvalidPassword":{
+        "username":"standard_user",
+        "password":"wrong_Password"
+    },
+    "invalidUserValidPassword":{
+        "username":"problem_user",
+        "password":"secret_sauce"
+    },
+    "invalidUserInvalidPassword":{
+        "username":"problem_user",
+        "password":"wrong_Password"
+    }
+}

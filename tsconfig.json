@@ -11,5 +11,5 @@
 "forceConsistentCasingInFileNames": true, 
 "types": ["node", "@playwright/test"] 
 }, 
-"include": ["tests/**/*.ts", "playwright.config.ts", "tests-examples/demo todo-app.spec.ts", "tests/example.spec.ts"] 
+"include": ["tests/**/*.ts", "playwright.config.ts", "tests-examples/demo todo-app.spec.ts", "tests/example.spec.ts", "src/nonExecutableTests/TC_InventoryPage.spec.ts", "src/nonExecutableTests/TC_LoginTestCases.spec.ts"] 
 }
