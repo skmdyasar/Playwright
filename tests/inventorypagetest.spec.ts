@@ -3,9 +3,8 @@ import loginData from "../src/testData/loginData.json" with {type: "json"};
 import {excelDDT} from "../src/utility/ExcelDDT.js";
 
 test.beforeEach(async({loginPage})=>{
-   await loginPage.openLoginPage();
-   await loginPage.login(loginData.validUserValidPassword.username,loginData.validUserValidPassword.password);
-   // await loginPage.login(process.env.APPUSERNAME!,process.env.APPPASSWORD!);//reading environents
+   // await loginPage.login(loginData.validUserValidPassword.username,loginData.validUserValidPassword.password);
+   await loginPage.login(process.env.APP_USERNAME!,process.env.APP_PASSWORD!);//reading environents
 })
 
 test("Test for Total product count",async({inventoryPage})=>{

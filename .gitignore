@@ -6,3 +6,13 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+allure-results/
+allure-report/
+reporting-labs/
+reporting-labs.config.ts
+
+# config/.env.*
+!config/.env.example
+reporting-labs.history.json
+
+

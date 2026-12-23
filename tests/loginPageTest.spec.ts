@@ -2,22 +2,13 @@ import {test, expect} from "../src/fixtures/pageFixture.js";
 import loginData from "../src/testData/loginData.json" with {type: "json"};
 import {excelDDT} from "../src/utility/ExcelDDT.js";
 
+test("Test for Validating Login Page URL", async({page, reusable, loginPage}) => {
+    await expect(page).toHaveURL(/saucedemo/);
+})
 
-// test.beforeEach(async({loginPage})=>{
-//     await loginPage.openLoginPage();
-// })
-
-
-// test("Test for Validating Login Page URL", async({page, reusable}) => {
-//     // expect(await reusable.getPageURL()).toBe("https://www.saucedemo.com/");
-//     await expect(page).toHaveURL(/saucedemo/);
-//     // await expect(page).toHaveURL(/inventory/);
-// })
-
-// test("Test for Validating Login Page Title", async({page}) => {
-//     // expect(await reusable.getPageTitle()).toContain("Swag Labs");
-//     await expect(page).toHaveTitle(/Labs/);
-// })
+test("Test for Validating Login Page Title", async({page, loginPage}) => {
+    await expect(page).toHaveTitle(/Labs/);
+})
 
 test("Test for Login functionality with valid userName and Valid Password", async({page, loginPage, reusable}) => {
     await loginPage.login(loginData.validUserValidPassword.username, loginData.validUserValidPassword.password);

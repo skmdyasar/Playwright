@@ -1,8 +1,8 @@
-import {BasePage} from "../pages/BasePage.js";
 import {Page, Locator} from "@playwright/test";
 
 
-export class InventoryPage extends BasePage {
+export class InventoryPage {
+    private readonly page : Page;
     private readonly productList;
     private readonly footerList;
     private readonly addToCartBtn;
@@ -10,10 +10,10 @@ export class InventoryPage extends BasePage {
     private readonly selectBropDown;
 
     constructor(page:Page){
-        super(page);
+        this.page = page;
         this.productList = page.locator("div.inventory_item_name");
         this.footerList = page.locator("ul.social a");
-        this.addToCartBtn = page.getByRole('button',{name:'Add to cart'});
+        this.addToCartBtn = page.getByRole('button',{name:'Add to cart'}).first();
         this.cartOption = page.locator("span.shopping_cart_badge");
         this.selectBropDown = page.locator("select.product_sort_container");
     }
@@ -43,7 +43,7 @@ export class InventoryPage extends BasePage {
             }
         }
 
-        await this.addToCartBtn.waitFor({state:"visible"});
+        await this.addToCartBtn.first().waitFor({state:"visible"});
         await this.addToCartBtn.click();
         console.log(`Product ${productName} added to cart`);
     }
