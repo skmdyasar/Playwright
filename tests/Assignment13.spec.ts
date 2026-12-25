@@ -6,7 +6,7 @@ Multi Selection With Cascade Option Select
 */
 
 import {Locator, test, expect} from "@playwright/test";
-import {selectMultipleDropDownOptions} from "../../src/utilities/SelectMultipleOptions";
+import {selectMultipleDropDownOptions} from "../src/utilities/SelectMultipleOptions";
 
 test("Test for Multi Selection With Cascade Option Select", async({page}) => {
     await page.goto("https://www.jqueryscript.net/demo/Drop-Down-Combo-Tree/");

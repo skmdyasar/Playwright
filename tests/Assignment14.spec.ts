@@ -6,7 +6,7 @@ Navigate https://www.redbus.in/ app and autodate given calendar
 */
 
 import {Locator, test, expect} from "@playwright/test";
-import {selectMultipleDropDownOptions} from "../../src/utilities/SelectMultipleOptions";
+import {selectMultipleDropDownOptions} from "../src/utilities/SelectMultipleOptions";
 
 test("Test for Calendar Date Picker Selection for Red Bus", async({page}) => {
     await page.goto("https://www.redbus.in/", {waitUntil:"load"});
